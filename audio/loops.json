@@ -1,0 +1,22 @@
+{
+  "Bossfight": {
+    "loopStart": 0,
+    "loopEnd": 55.825,
+    "introSeconds": 18.85
+  },
+  "CalmIsland": {
+    "loopStart": 0,
+    "loopEnd": 38.905,
+    "introSeconds": 19.71
+  },
+  "Pirate": {
+    "loopStart": 0,
+    "loopEnd": 29.593,
+    "introSeconds": 21.08
+  },
+  "Sailing": {
+    "loopStart": 0,
+    "loopEnd": 24.715,
+    "introSeconds": 4.16
+  }
+}
