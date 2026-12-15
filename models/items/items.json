@@ -1,0 +1,66 @@
+{
+ "food": [
+  "Coconut",
+  "Coconut_Half",
+  "Coconut_Drink",
+  "Banana",
+  "Berries",
+  "Pineapple",
+  "Raw_Meat",
+  "Raw_Fish",
+  "Seafood_Soup",
+  "Fruit_Salad",
+  "Cooked_Meat",
+  "Meat_Roast",
+  "Grilled_Fish",
+  "Healing_Tonic",
+  "Mango"
+ ],
+ "resource": [
+  "Wood",
+  "Palm_Leaf",
+  "Stone",
+  "Fiber",
+  "Rope",
+  "Cloth",
+  "Iron_Ore",
+  "Copper_Ore",
+  "Shell",
+  "Resin",
+  "Crystal",
+  "Ancient_Relic"
+ ],
+ "weapon": [
+  "Wooden_Club",
+  "Dagger",
+  "Cutlass",
+  "Stone_Spear",
+  "Slingshot",
+  "Flintlock_Pistol"
+ ],
+ "tool": [
+  "Stone_Axe",
+  "Hammer",
+  "Fishing_Rod",
+  "Shovel"
+ ],
+ "treasure": [
+  "Gold_Coin",
+  "Coin_Pile",
+  "Gold_Bar",
+  "Ruby",
+  "Emerald",
+  "Sapphire",
+  "Amethyst",
+  "Pearl",
+  "Pearl_Necklace",
+  "Crown",
+  "Goblet",
+  "Treasure_Map",
+  "Compass",
+  "Spyglass",
+  "Iron_Key",
+  "Golden_Key",
+  "Message_Bottle"
+ ]
+}
